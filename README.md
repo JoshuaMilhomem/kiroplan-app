@@ -43,12 +43,12 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="50%"><img src="imagens/inicio.png" alt="Início no tema escuro, com contas vencidas e o valor que vai sobrar no mês" width="300"><br><b>Comece pelo que importa</b><br>O que venceu, o que vem aí e quanto vai sobrar.</td>
-    <td align="center" valign="top" width="50%"><img src="imagens/nova-despesa.png" alt="Nova despesa, com valor, categorias, descrição e data" width="300"><br><b>Anote em segundos</b><br>Valor, categoria e pronto.</td>
+    <td align="center" valign="top" width="50%"><img src="imagens/inicio.png" alt="Início no tema escuro, com contas vencidas e o valor que vai sobrar no mês" width="300"><br><b>Comece pelo que importa</b><br>Contas do dia e o que vai sobrar.</td>
+    <td align="center" valign="top" width="50%"><img src="imagens/nova-despesa.png" alt="Nova despesa, com valor, categorias, descrição e data" width="300"><br><b>Anote em segundos</b><br>Valor, categoria, data e pronto.</td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="50%"><img src="imagens/orcamento.png" alt="Orçamento do mês, com 91% usado e quanto resta por dia" width="300"><br><b>Gaste dentro do combinado</b><br>Orçamento por categoria e quanto resta por dia.</td>
-    <td align="center" valign="top" width="50%"><img src="imagens/calendario.png" alt="Calendário do mês, com os dias que têm lançamentos" width="300"><br><b>Enxergue o mês inteiro</b><br>Cada dia com o que entra e o que sai.</td>
+    <td align="center" valign="top" width="50%"><img src="imagens/orcamento.png" alt="Orçamento do mês, com 91% usado e quanto resta por dia" width="300"><br><b>Siga seu orçamento</b><br>Veja quanto ainda resta por dia.</td>
+    <td align="center" valign="top" width="50%"><img src="imagens/calendario.png" alt="Calendário do mês, com os dias que têm lançamentos" width="300"><br><b>Enxergue o mês inteiro</b><br>Veja o que entra e sai por dia.</td>
   </tr>
 </table>
 
